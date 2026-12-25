@@ -1,0 +1,143 @@
+SRI Gate Integrity Package - GitHub release copy (Apache-2.0) verification results, Dec 25, 2026 17:08 CT
+
+== pytest -v ==
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /workspace/sri_gate_integrity_github_publish_2026-12-25
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.15.1
+collecting ... collected 109 items
+
+tests/test_hygiene.py::test_no_bom_bytes_anywhere PASSED                 [  0%]
+tests/test_hygiene.py::test_all_files_are_utf8 PASSED                    [  1%]
+tests/test_hygiene.py::test_no_forbidden_terms PASSED                    [  2%]
+tests/test_hygiene.py::test_only_standard_and_cryptography_imports PASSED [  3%]
+tests/test_hygiene.py::test_no_network_modules_used PASSED               [  4%]
+tests/test_hygiene.py::test_no_private_keys_in_examples PASSED           [  5%]
+tests/test_hygiene.py::test_no_cache_or_build_artifacts PASSED           [  6%]
+tests/test_piece1_one_time_use.py::test_valid_commit_executes_through_build_runtime PASSED [  7%]
+tests/test_piece1_one_time_use.py::test_recorded_gate_version_and_binding_hashes_filled PASSED [  8%]
+tests/test_piece1_one_time_use.py::test_unsupported_gate_version_denied_and_recorded PASSED [  9%]
+tests/test_piece1_one_time_use.py::test_replay_denied PASSED             [ 10%]
+tests/test_piece1_one_time_use.py::test_replay_concurrent_threads_exactly_one_wins PASSED [ 11%]
+tests/test_piece1_one_time_use.py::test_replay_across_processes_file_ledger PASSED [ 11%]
+tests/test_piece1_one_time_use.py::test_replay_persists_across_restart PASSED [ 12%]
+tests/test_piece1_one_time_use.py::test_forged_signature_one_byte_changed PASSED [ 13%]
+tests/test_piece1_one_time_use.py::test_signature_from_unregistered_key PASSED [ 14%]
+tests/test_piece1_one_time_use.py::test_amount_changed_after_signing PASSED [ 15%]
+tests/test_piece1_one_time_use.py::test_malformed_signature[] PASSED     [ 16%]
+tests/test_piece1_one_time_use.py::test_malformed_signature[zz] PASSED   [ 17%]
+tests/test_piece1_one_time_use.py::test_malformed_signature[abababababababababab] PASSED [ 18%]
+tests/test_piece1_one_time_use.py::test_malformed_signature[None] PASSED [ 19%]
+tests/test_piece1_one_time_use.py::test_malformed_signature[123] PASSED  [ 20%]
+tests/test_piece1_one_time_use.py::test_wrong_authority_denied PASSED    [ 21%]
+tests/test_piece1_one_time_use.py::test_wrong_destination_denied PASSED  [ 22%]
+tests/test_piece1_one_time_use.py::test_missing_spec_denied PASSED       [ 22%]
+tests/test_piece1_one_time_use.py::test_expired_spec_denied PASSED       [ 23%]
+tests/test_piece1_one_time_use.py::test_amount_over_ceiling_denied PASSED [ 24%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[] PASSED [ 25%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[   ] PASSED [ 26%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[{not json] PASSED [ 27%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[[]] PASSED [ 28%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[{}] PASSED [ 29%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[{"consumed_commit_ids": "x"}] PASSED [ 30%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[{"consumed_commit_ids": [1]}] PASSED [ 31%]
+tests/test_piece1_one_time_use.py::test_corrupt_ledger_fails_closed[{"consumed_commit_ids": ["a", "a"]}] PASSED [ 32%]
+tests/test_piece1_one_time_use.py::test_deny_by_default_no_inputs PASSED [ 33%]
+tests/test_piece1_one_time_use.py::test_deny_by_default_no_predicate_in_ledger PASSED [ 33%]
+tests/test_piece1_one_time_use.py::test_deny_by_default_missing_revocation_or_krl PASSED [ 34%]
+tests/test_piece1_one_time_use.py::test_deny_by_default_absent_commit PASSED [ 35%]
+tests/test_piece1_one_time_use.py::test_predicate_exception_is_deny PASSED [ 36%]
+tests/test_piece1_one_time_use.py::test_truthy_non_true_is_deny PASSED   [ 37%]
+tests/test_piece1_one_time_use.py::test_missing_coordinator PASSED       [ 38%]
+tests/test_piece1_one_time_use.py::test_mismatched_coordinator PASSED    [ 39%]
+tests/test_piece1_one_time_use.py::test_missing_ledger PASSED            [ 40%]
+tests/test_piece2_approvals_revocation.py::test_bump_sets_revoked PASSED [ 41%]
+tests/test_piece2_approvals_revocation.py::test_sensor_trigger_sets_revoked PASSED [ 42%]
+tests/test_piece2_approvals_revocation.py::test_revoked_resource_denied_by_gate PASSED [ 43%]
+tests/test_piece2_approvals_revocation.py::test_stale_revocation_version_denied PASSED [ 44%]
+tests/test_piece2_approvals_revocation.py::test_unknown_status_counts_as_revoked PASSED [ 44%]
+tests/test_piece2_approvals_revocation.py::test_retired_key_has_no_private_material_and_cannot_sign PASSED [ 45%]
+tests/test_piece2_approvals_revocation.py::test_revoked_issuer_key_denied PASSED [ 46%]
+tests/test_piece2_approvals_revocation.py::test_signature_from_retired_key_denied_after_rotation PASSED [ 47%]
+tests/test_piece2_approvals_revocation.py::test_two_of_three_external_approvals_pass PASSED [ 48%]
+tests/test_piece2_approvals_revocation.py::test_one_of_three_fails PASSED [ 49%]
+tests/test_piece2_approvals_revocation.py::test_high_risk_without_policy_or_approvals_fails PASSED [ 50%]
+tests/test_piece2_approvals_revocation.py::test_same_approver_cannot_be_counted_twice PASSED [ 51%]
+tests/test_piece2_approvals_revocation.py::test_approval_for_different_commit_fails PASSED [ 52%]
+tests/test_piece2_approvals_revocation.py::test_unknown_approver_fails PASSED [ 53%]
+tests/test_piece2_approvals_revocation.py::test_approval_by_revoked_approver_fails PASSED [ 54%]
+tests/test_piece2_approvals_revocation.py::test_policy_holds_no_private_keys_and_cannot_sign PASSED [ 55%]
+tests/test_piece2_approvals_revocation.py::test_policy_rejects_bad_threshold PASSED [ 55%]
+tests/test_piece2_approvals_revocation.py::test_all_n_approvals_retained_in_event_and_removal_fails PASSED [ 56%]
+tests/test_piece2_approvals_revocation.py::test_no_hash_shortcut_counts_as_approval PASSED [ 57%]
+tests/test_piece2_approvals_revocation.py::test_chain_challenge_hidden_by_later_clean_record_still_revoked PASSED [ 58%]
+tests/test_piece2_approvals_revocation.py::test_chain_signed_resolution_clears_challenge PASSED [ 59%]
+tests/test_piece2_approvals_revocation.py::test_chain_unsigned_or_forged_resolution_rejected PASSED [ 60%]
+tests/test_piece2_approvals_revocation.py::test_chain_duplicate_version_refused_and_records_immutable PASSED [ 61%]
+tests/test_piece2_approvals_revocation.py::test_chain_revoked_denies_gate PASSED [ 62%]
+tests/test_piece3_audit_proofs.py::test_verify_event_detects_edit PASSED [ 63%]
+tests/test_piece3_audit_proofs.py::test_audit_log_valid PASSED           [ 64%]
+tests/test_piece3_audit_proofs.py::test_audit_log_refuses_unsigned_or_foreign_event PASSED [ 65%]
+tests/test_piece3_audit_proofs.py::test_audit_log_edited_field_detected PASSED [ 66%]
+tests/test_piece3_audit_proofs.py::test_audit_log_edited_and_rehashed_still_detected PASSED [ 66%]
+tests/test_piece3_audit_proofs.py::test_audit_log_deleted_entry_detected PASSED [ 67%]
+tests/test_piece3_audit_proofs.py::test_audit_log_swapped_entries_detected PASSED [ 68%]
+tests/test_piece3_audit_proofs.py::test_audit_log_truncated_tail_detected_against_bundle_merkle PASSED [ 69%]
+tests/test_piece3_audit_proofs.py::test_audit_log_corrupt_file_fails_closed PASSED [ 70%]
+tests/test_piece3_audit_proofs.py::test_batch_with_already_consumed_id_changes_nothing PASSED [ 71%]
+tests/test_piece3_audit_proofs.py::test_batch_duplicate_inside_batch_changes_nothing PASSED [ 72%]
+tests/test_piece3_audit_proofs.py::test_batch_denied_predicate_or_missing_predicate_changes_nothing PASSED [ 73%]
+tests/test_piece3_audit_proofs.py::test_batch_crash_mid_commit_leaves_previous_state PASSED [ 74%]
+tests/test_piece3_audit_proofs.py::test_batch_missing_coordinator_fails_closed PASSED [ 75%]
+tests/test_piece3_audit_proofs.py::test_batch_state_persists_and_corrupt_fails_closed PASSED [ 76%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[1] PASSED [ 77%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[2] PASSED [ 77%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[3] PASSED [ 78%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[4] PASSED [ 79%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[5] PASSED [ 80%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[8] PASSED [ 81%]
+tests/test_piece3_audit_proofs.py::test_merkle_proof_valid_for_every_leaf[9] PASSED [ 82%]
+tests/test_piece3_audit_proofs.py::test_merkle_altered_leaf_or_sibling_or_root_fails PASSED [ 83%]
+tests/test_piece3_audit_proofs.py::test_merkle_unknown_leaf_has_no_proof PASSED [ 84%]
+tests/test_piece3_audit_proofs.py::test_batch_returns_proof_for_every_id_and_signed_root PASSED [ 85%]
+tests/test_piece3_audit_proofs.py::test_sample_bundle_passes PASSED      [ 86%]
+tests/test_piece3_audit_proofs.py::test_cli_sample_passes_and_tamper_fails PASSED [ 87%]
+tests/test_piece3_audit_proofs.py::test_cli_missing_folder_fails PASSED  [ 88%]
+tests/test_piece3_audit_proofs.py::test_bundle_missing_file_fails[manifest.json] PASSED [ 88%]
+tests/test_piece3_audit_proofs.py::test_bundle_missing_file_fails[commits.json] PASSED [ 89%]
+tests/test_piece3_audit_proofs.py::test_bundle_missing_file_fails[audit_log.json] PASSED [ 90%]
+tests/test_piece3_audit_proofs.py::test_bundle_missing_file_fails[merkle.json] PASSED [ 91%]
+tests/test_piece3_audit_proofs.py::test_bundle_bad_json_fails PASSED     [ 92%]
+tests/test_piece3_audit_proofs.py::test_bundle_edited_event_amount_fails PASSED [ 93%]
+tests/test_piece3_audit_proofs.py::test_bundle_deleted_log_entry_fails PASSED [ 94%]
+tests/test_piece3_audit_proofs.py::test_bundle_removed_approval_fails PASSED [ 95%]
+tests/test_piece3_audit_proofs.py::test_bundle_merkle_proof_altered_fails PASSED [ 96%]
+tests/test_piece3_audit_proofs.py::test_bundle_root_signature_altered_fails PASSED [ 97%]
+tests/test_piece3_audit_proofs.py::test_bundle_swapped_issuer_key_fails PASSED [ 98%]
+tests/test_piece3_audit_proofs.py::test_bundle_revoked_issuer_fails PASSED [ 99%]
+tests/test_piece3_audit_proofs.py::test_bundle_contains_no_private_keys PASSED [100%]
+
+============================= 109 passed in 0.35s ==============================
+pytest_exit=0
+
+== python -m sri_integrity.cli verify examples/sample_bundle ==
+  ok: manifest loaded (public keys only)
+  ok: audit log: 6 entries, signatures and hash chain valid
+  ok: decisions: 3 executed commits re-checked (signature, authority, amount, revocation, approvals)
+  ok: merkle: root bf0cfd95653a7a4d... signed, 3 inclusion proofs valid
+PASS
+exit=0
+
+== same command on a /tmp copy with one character changed in audit_log.json ==
+  ok: manifest loaded (public keys only)
+FAIL AUDIT_ENTRY_HASH_MISMATCH
+exit=1
+
+== same command on a /tmp copy with one Merkle proof sibling changed ==
+  ok: manifest loaded (public keys only)
+  ok: audit log: 6 entries, signatures and hash chain valid
+  ok: decisions: 3 executed commits re-checked (signature, authority, amount, revocation, approvals)
+FAIL MERKLE_PROOF_INVALID:commit-0001
+exit=1

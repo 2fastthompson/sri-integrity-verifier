@@ -1,0 +1,20 @@
+{
+  "approval_policy": {
+    "approver_public_keys": {
+      "approver-a": "cf8e2ec667fd22f7e2cd11334fd1758e0f04966535b826955f322a09ad9487cd",
+      "approver-b": "761e54e846324a6997379549f09b7f2c59ede09f02f4bd9cec398e4eb3b30c95",
+      "approver-c": "849eff0f6034f394d151335ab8dd496307c80b0b5d0d17f1322326e59d6de2c5"
+    },
+    "policy_id": "demo-policy-2of3",
+    "threshold": 2
+  },
+  "format": "sri-integrity-bundle/1",
+  "high_risk_action_types": [
+    "high_risk"
+  ],
+  "issuer_key_id": "sri-demo-issuer",
+  "issuer_public_key": "3987adfec68740a21a78d4fe748ecd882e19db9855b0f62372f57d46eca78c1b",
+  "key_revocation_list": {
+    "revoked_key_fingerprints": []
+  }
+}

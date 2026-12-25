@@ -1,0 +1,144 @@
+{
+  "commits": {
+    "commit-0001": {
+      "commit": {
+        "action_type": "standard",
+        "actor_id": "demo-agent",
+        "amount": 250,
+        "authority_hash": "7059596dd7c8bddd4d982639afa263ae21a9d06dce67f0b8f1f99ebb339429f4",
+        "commit_id": "commit-0001",
+        "committed_at": "1500000.0",
+        "decision": "ALLOW",
+        "destination": "demo-destination",
+        "gate_version": "vGate-integrity-1",
+        "nonce": "n-0001",
+        "payment_identity": "demo-payer",
+        "pre_state_hash": "0982d864ed29163592aa682a4a05c404953adf28045764ee4f908d04f8d185bd",
+        "principal_id": "demo-principal",
+        "reason": "authorized",
+        "request_hash": "99e49c7f405a3063531dcdcb08431fdf6d077d727ae64c1dee6398dfff85d4e1",
+        "resource_id": "demo-resource",
+        "revocation_version": "0"
+      },
+      "spec": {
+        "authority_id": "demo-authority",
+        "authorized_amount_or_ceiling": 1000,
+        "authorized_destination": "demo-destination",
+        "authorized_payment_identity": null,
+        "spec_expires_at": 2000000.0
+      }
+    },
+    "commit-0003": {
+      "commit": {
+        "action_type": "high_risk",
+        "actor_id": "demo-agent",
+        "amount": 900,
+        "authority_hash": "7059596dd7c8bddd4d982639afa263ae21a9d06dce67f0b8f1f99ebb339429f4",
+        "commit_id": "commit-0003",
+        "committed_at": "1500000.0",
+        "decision": "ALLOW",
+        "destination": "demo-destination",
+        "gate_version": "vGate-integrity-1",
+        "nonce": "n-0003",
+        "payment_identity": "demo-payer",
+        "pre_state_hash": "5f7421e23a1430d621e37e828e873edfc4d8258590e5db9e17e32d4e2bb8ed4b",
+        "principal_id": "demo-principal",
+        "reason": "authorized",
+        "request_hash": "e72675369a15feba40efc9fbda86c6442db4e495e7803b99c196073330bc8366",
+        "resource_id": "demo-resource",
+        "revocation_version": "0"
+      },
+      "spec": {
+        "authority_id": "demo-authority",
+        "authorized_amount_or_ceiling": 1000,
+        "authorized_destination": "demo-destination",
+        "authorized_payment_identity": null,
+        "spec_expires_at": 2000000.0
+      }
+    },
+    "commit-0004": {
+      "commit": {
+        "action_type": "high_risk",
+        "actor_id": "demo-agent",
+        "amount": 500,
+        "authority_hash": "7059596dd7c8bddd4d982639afa263ae21a9d06dce67f0b8f1f99ebb339429f4",
+        "commit_id": "commit-0004",
+        "committed_at": "1500000.0",
+        "decision": "ALLOW",
+        "destination": "demo-destination",
+        "gate_version": "vGate-integrity-1",
+        "nonce": "n-0004",
+        "payment_identity": "demo-payer",
+        "pre_state_hash": "03d7d126a93df9b04506026e4078e3ce525b238b032c85bf104071484736c07c",
+        "principal_id": "demo-principal",
+        "reason": "authorized",
+        "request_hash": "61e6bcc1f02b947b60f8cc11548c361372b0c5b7d01a83c6eb73671790383218",
+        "resource_id": "demo-resource",
+        "revocation_version": "0"
+      },
+      "spec": {
+        "authority_id": "demo-authority",
+        "authorized_amount_or_ceiling": 1000,
+        "authorized_destination": "demo-destination",
+        "authorized_payment_identity": null,
+        "spec_expires_at": 2000000.0
+      }
+    },
+    "commit-0005": {
+      "commit": {
+        "action_type": "standard",
+        "actor_id": "demo-agent",
+        "amount": 100,
+        "authority_hash": "7059596dd7c8bddd4d982639afa263ae21a9d06dce67f0b8f1f99ebb339429f4",
+        "commit_id": "commit-0005",
+        "committed_at": "1500000.0",
+        "decision": "ALLOW",
+        "destination": "demo-destination",
+        "gate_version": "vGate-integrity-1",
+        "nonce": "n-0005",
+        "payment_identity": "demo-payer",
+        "pre_state_hash": "03d7d126a93df9b04506026e4078e3ce525b238b032c85bf104071484736c07c",
+        "principal_id": "demo-principal",
+        "reason": "authorized",
+        "request_hash": "ca70b9368c1f935d8adc27a267fc6fb27361e8e01e279589dc2cb8c91eb21a7f",
+        "resource_id": "demo-resource",
+        "revocation_version": "0"
+      },
+      "spec": {
+        "authority_id": "demo-authority",
+        "authorized_amount_or_ceiling": 1000,
+        "authorized_destination": "demo-destination",
+        "authorized_payment_identity": null,
+        "spec_expires_at": 2000000.0
+      }
+    },
+    "commit-0006": {
+      "commit": {
+        "action_type": "standard",
+        "actor_id": "demo-agent",
+        "amount": 75,
+        "authority_hash": "7059596dd7c8bddd4d982639afa263ae21a9d06dce67f0b8f1f99ebb339429f4",
+        "commit_id": "commit-0006",
+        "committed_at": "1500000.0",
+        "decision": "ALLOW",
+        "destination": "demo-destination",
+        "gate_version": "vGate-integrity-1",
+        "nonce": "n-0006",
+        "payment_identity": "demo-payer",
+        "pre_state_hash": "03d7d126a93df9b04506026e4078e3ce525b238b032c85bf104071484736c07c",
+        "principal_id": "demo-principal",
+        "reason": "authorized",
+        "request_hash": "505292d62eaa7859170e93f8ea2a6abd94259ce4bcbb0fa37915503fb9bfbb45",
+        "resource_id": "demo-resource",
+        "revocation_version": "0"
+      },
+      "spec": {
+        "authority_id": "demo-authority",
+        "authorized_amount_or_ceiling": 1000,
+        "authorized_destination": "demo-destination",
+        "authorized_payment_identity": null,
+        "spec_expires_at": 2000000.0
+      }
+    }
+  }
+}

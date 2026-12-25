@@ -1,0 +1,53 @@
+{
+  "batches": [
+    {
+      "commit_ids": [
+        "commit-0001",
+        "commit-0003",
+        "commit-0006"
+      ],
+      "leaf_count": 3,
+      "root": "bf0cfd95653a7a4de4afc6b38a31fe8812f41edba845812522b8f25e156d6ac0",
+      "root_signature": "aaa87e287b739cb57a1dda50557aa7da00fe1d0ea5c5ed009c4032d445f5da2984a3122110de0682769a7b5b586c5b12b8b359f63dd79ac26931236c3a725003"
+    }
+  ],
+  "leaf_ids": [
+    "commit-0001",
+    "commit-0003",
+    "commit-0006"
+  ],
+  "proofs": {
+    "commit-0001": [
+      {
+        "sibling_hash": "0d2a3746df837ab98b4310b5171263d86df0886d5ea575bb18e9ba0cad7f49aa",
+        "side": "right"
+      },
+      {
+        "sibling_hash": "186f373ae187083c2b3ebe833ae4721aae881dcd5576aef7241312036d5ef3b7",
+        "side": "right"
+      }
+    ],
+    "commit-0003": [
+      {
+        "sibling_hash": "1eeb9cffc3f757e7e99f856cb478dfd4149bfbd44be4df44da3f99011ade6fe3",
+        "side": "left"
+      },
+      {
+        "sibling_hash": "186f373ae187083c2b3ebe833ae4721aae881dcd5576aef7241312036d5ef3b7",
+        "side": "right"
+      }
+    ],
+    "commit-0006": [
+      {
+        "sibling_hash": null,
+        "side": "odd"
+      },
+      {
+        "sibling_hash": "e08b066163b9fc65dc22a27a07d35b5948dfd6cde6e12683803fdc9219f7faab",
+        "side": "left"
+      }
+    ]
+  },
+  "root": "bf0cfd95653a7a4de4afc6b38a31fe8812f41edba845812522b8f25e156d6ac0",
+  "root_signature": "aaa87e287b739cb57a1dda50557aa7da00fe1d0ea5c5ed009c4032d445f5da2984a3122110de0682769a7b5b586c5b12b8b359f63dd79ac26931236c3a725003"
+}
