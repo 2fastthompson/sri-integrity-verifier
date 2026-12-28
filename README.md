@@ -1,5 +1,7 @@
 # SRI Gate Integrity Package
 
+[![tests](https://github.com/2fastthompson/sri-integrity-verifier/actions/workflows/tests.yml/badge.svg)](https://github.com/2fastthompson/sri-integrity-verifier/actions/workflows/tests.yml)
+
 Sentinel Risk Intelligence LLC. Built December 25, 2026.
 
 This package lets anyone check, on their own computer, that an approved action ran **only once**, that a high-risk action had **enough real approvals from separate approvers**, and that the **record of decisions was not edited afterward**. The checker needs no private keys and no internet connection.
