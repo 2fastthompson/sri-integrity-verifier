@@ -6,6 +6,10 @@ Sentinel Risk Intelligence LLC. Built December 25, 2026.
 
 This package lets anyone check, on their own computer, that an approved action ran **only once**, that a high-risk action had **enough real approvals from separate approvers**, and that the **record of decisions was not edited afterward**. The checker needs no private keys and no internet connection.
 
+![SRI Integrity Verifier: how an action is checked, recorded, and verified offline](docs/sri-integrity-diagram.png)
+
+![Animated illustration of detecting a changed record](docs/sri-integrity-demo.gif)
+
 ## What it proves
 
 | Guarantee | How it is enforced |
@@ -74,6 +78,14 @@ LICENSE               Apache License 2.0
 | `merkle.json` | `leaf_ids`, `root`, `root_signature`, signed `batches`, and `proofs` for every leaf |
 
 Canonical JSON sorts keys recursively and uses compact separators, so signatures are repeatable. Merkle rule: leaf = SHA-256 of `{"leaf_id": id}`; pair = SHA-256 of `{"left": L, "right": R}`; an odd last node = SHA-256 of `{"node": L}`. A batch root is signed over `{"merkle_root": root, "leaf_count": n}`.
+
+## Links
+
+- Website: [Sentinel Risk Intelligence](https://www.sentinelriskintelligence.com)
+- Related public kit: [The-Discovery](https://github.com/2fastthompson/The-Discovery)
+- Related tool wrapper, with Python and MCP-style examples: [sri-toolguard](https://github.com/2fastthompson/sri-toolguard)
+
+Want to try connecting your own Python or MCP-style tools to fixed rules? See the [ToolGuard examples](https://github.com/2fastthompson/sri-toolguard#drop-it-in-about-10-lines). ToolGuard is a separate project.
 
 ## License
 

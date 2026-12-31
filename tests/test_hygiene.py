@@ -40,6 +40,20 @@ ALLOWED_IMPORTS = {
 }
 
 
+ALLOWED_IMAGES = {
+    "docs/sri-integrity-diagram.png": (b"\x89PNG\r\n\x1a\n",),
+    "docs/sri-integrity-demo.gif": (b"GIF87a", b"GIF89a"),
+}
+
+def _is_allowed_image(p):
+    rel = p.relative_to(ROOT).as_posix()
+    if rel not in ALLOWED_IMAGES:
+        return False
+    assert not p.is_symlink(), p
+    assert p.read_bytes().startswith(ALLOWED_IMAGES[rel]), p
+    return True
+
+
 def _files():
     out = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
@@ -56,6 +70,8 @@ def test_no_bom_bytes_anywhere():
 
 def test_all_files_are_utf8():
     for p in _files():
+        if _is_allowed_image(p):
+            continue
         p.read_bytes().decode("utf-8")
 
 
@@ -63,6 +79,8 @@ def test_no_forbidden_terms():
     import re
     for p in _files():
         if p.name == "SHA256SUMS":
+            continue
+        if _is_allowed_image(p):
             continue
         text = p.read_text(encoding="utf-8").lower()
         for term in FORBIDDEN:
